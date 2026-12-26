@@ -10,5 +10,5 @@ Outside research, I build small tools and playful experiments (such as [Lantai](
 
 ---
 
-> *人生如负重致远，不可急躁。*  
-> *Life is like carrying a heavy burden on a long journey; one must not be hasty.*
+*人生如负重致远，不可急躁。*  
+*Life is like carrying a heavy burden on a long journey; one must not be hasty.*
