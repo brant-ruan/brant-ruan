@@ -6,7 +6,7 @@ My research focuses on **securing LLM-based agents in real-world software ecosys
 
 Outside research, I build small tools and playful experiments (such as [Lantai](https://lantai.wohin.me/)) and write essays in Chinese.
 
-[Homepage](https://profile.wohin.me) · [Google Scholar](https://scholar.google.com/citations?user=uYAzh-gAAAAJ) · [Blog](https://blog.wohin.me) · [Email](mailto:bonan.ruan@u.nus.edu)
+[Homepage](https://profile.wohin.me) · [X](https://x.com/wohin_me) · [Google Scholar](https://scholar.google.com/citations?user=uYAzh-gAAAAJ) · [Blog](https://blog.wohin.me) · [Email](mailto:bonan.ruan@u.nus.edu)
 
 ---
 
