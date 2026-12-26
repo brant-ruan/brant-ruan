@@ -1,6 +1,6 @@
 ### Hi, I'm Bonan Ruan (阮博男)
 
-Ph.D. candidate in Computer Science at the **National University of Singapore (NUS)**, advised by Prof. [Zhenkai Liang](https://www.comp.nus.edu.sg/~liangzk/).
+Ph.D. candidate in Computer Science at the **National University of Singapore (NUS)**.
 
 My research focuses on **securing LLM-based agents in real-world software ecosystems**—studying risks across agent tools, skills, and workflows, and bringing principles from systems security to defend against them. I also work on **systems security**, **software supply chain security**, and **vulnerability analysis**.
 
